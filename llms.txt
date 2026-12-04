@@ -24,6 +24,7 @@
 - [Finding the best roofer in mission viejo](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/best-roofer-in-mission-viejo/): Searching for the best roofer in Mission Viejo? Use a practical checklist, prepare clear roof details, and call Wright Brothers Roofing & Construction.
 
 ## Newsroom
+- [Mission Viejo Homeowners Can Review Emergency Roof Repair in a New Wright Brothers Guide](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/news/2026-12-04-mission-viejo-homeowners-can-review-emergency-roof/): Wright Brothers Roofing & Construction published an Emergency Roof Repair Mission Viejo guide, along with a YouTube video, podcast episode and SoundCloud audio. (2026-12-04)
 - [Mission Viejo Readers Can Now Find Roof Replacement Details in Four Formats](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/news/2026-12-04-mission-viejo-readers-can-now-find-roof/): Wright Brothers Roofing & Construction released a roof replacement guide for Mission Viejo, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-04)
 - [Wright Brothers Roofing & Construction Shares Roof Repair Guide](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/news/2026-11-28-wright-brothers-roofing-construction-shares-roof/): The Mission Viejo roofing contractor published a guide this week, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-28)
 - [Wright Brothers Roofing & Construction Publishes New Mission Viejo Guide](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/news/2026-11-13-wright-brothers-roofing-construction-publishes-new/): Wright Brothers Roofing & Construction published a Mission Viejo roofing guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-11-13)
@@ -38,4 +39,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/wright-brothers-roofing-and-construction-mission-v/news/rss.xml)
-- [Main resource site](https://wright-brothers-roofing-mission-viejo.localbusinesses1.chatgpt.site/news/2026-11-28-wright-brothers-roofing-construction-shares-new-mission/)
+- [Main resource site](https://wright-brothers-roofing-mission-viejo.localbusinesses1.chatgpt.site/emergency-roof-repair-mission-viejo)
